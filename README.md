@@ -60,4 +60,4 @@ The script automatically calculates and displays key physiological parameters in
 ### Execution
 1. Clone this repository:
    ```bash
-   git clone [https://github.com/YOUR-USERNAME/ECG-Signal-Processing-MATLAB.git](https://github.com/YOUR-USERNAME/ECG-Signal-Processing-MATLAB.git)
+   git clone [https://github.com/AlexiosAp/ECG-Signal-Processing-MATLAB.git](https://github.com/AlexiosAp/ECG-Signal-Processing-MATLAB.git)
